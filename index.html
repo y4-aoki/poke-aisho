@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#fff7dd" />
+  <title>ポケモン タイプあいしょう</title>
+  <meta name="description" content="こどもでもかんたんに、ポケモンのタイプあいしょうをしらべられるアプリです。" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="hero">
+      <div class="hero-ball" aria-hidden="true">●</div>
+      <div>
+        <p class="eyebrow">タイプを えらぶだけ！</p>
+        <h1>ポケモン<br class="mobile-only"> タイプあいしょう</h1>
+        <p class="lead">どの わざが つよいかな？</p>
+      </div>
+    </header>
+
+    <section class="picker-card attack-card" aria-labelledby="attack-title">
+      <div class="step"><span>1</span></div>
+      <div class="section-copy">
+        <h2 id="attack-title">わざの タイプを えらんでね</h2>
+        <p>こうげきする ほう</p>
+      </div>
+      <div id="attackTypes" class="type-grid" role="group" aria-label="わざのタイプ"></div>
+    </section>
+
+    <div class="versus" aria-hidden="true">▼</div>
+
+    <section class="picker-card defend-card" aria-labelledby="defend-title">
+      <div class="step"><span>2</span></div>
+      <div class="section-copy">
+        <h2 id="defend-title">あいての タイプを えらんでね</h2>
+        <p>こうげきを うける ほう</p>
+      </div>
+      <div id="defendTypes" class="type-grid" role="group" aria-label="あいてのタイプ"></div>
+    </section>
+
+    <section id="result" class="result result-wait" aria-live="polite">
+      <div id="resultFace" class="result-face" aria-hidden="true">👆</div>
+      <div>
+        <p id="resultTitle" class="result-title">2つの タイプを えらんでね</p>
+        <p id="resultText" class="result-text">えらぶと ここに けっかが でるよ</p>
+      </div>
+    </section>
+
+    <button id="resetButton" class="reset-button" type="button">もういちど えらぶ</button>
+
+    <section class="learn-card" aria-labelledby="learn-title">
+      <div class="learn-heading">
+        <span aria-hidden="true">💡</span>
+        <div>
+          <h2 id="learn-title">おぼえかた ヒント</h2>
+          <p>「ばつぐん！」に なる くみあわせ</p>
+        </div>
+      </div>
+      <div id="learnList" class="learn-list"></div>
+    </section>
+
+    <footer>
+      <p>タイプが 2つある ポケモンは、あいしょうが かわることが あるよ。</p>
+      <p class="disclaimer">このサイトは こじんが つくった がくしゅうようのサイトです。</p>
+    </footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
